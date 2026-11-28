@@ -1,0 +1,19 @@
+{
+  "name": "圖片工具箱：壓縮・AI 高清放大・AI 背景移除",
+  "short_name": "圖片工具箱",
+  "description": "在本機瀏覽器內壓縮圖片、放大圖片及移除背景，圖片不會上傳到伺服器。",
+  "lang": "zh-HK",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f172a",
+  "theme_color": "#4f46e5",
+  "categories": ["photo", "utilities", "productivity"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

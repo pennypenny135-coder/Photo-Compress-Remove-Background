@@ -4,7 +4,6 @@ export type ModeId = "compress" | "upscale" | "remove-bg";
 
 const TABS: { id: ModeId; label: string; icon: string }[] = [
   { id: "compress", label: "壓縮", icon: "🗜️" },
-  { id: "upscale", label: "AI 高清放大", icon: "🔍" },
   { id: "remove-bg", label: "去背", icon: "✂️" },
 ];
 
@@ -13,7 +12,7 @@ export default function ModeTabs({ active, onChange }: { active: ModeId; onChang
     <div
       role="tablist"
       aria-label="功能模式"
-      className="grid grid-cols-3 gap-1 rounded-2xl bg-slate-200/70 p-1 dark:bg-slate-800"
+      className="grid grid-cols-2 gap-1 rounded-2xl bg-slate-200/70 p-1 dark:bg-slate-800"
     >
       {TABS.map((t) => {
         const selected = t.id === active;
